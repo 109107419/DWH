@@ -132,12 +132,3 @@ keys look like `module.0.backbone...` and `module.1.Hash...`.
 
 - WTConv: https://github.com/BGU-CS-VIL/WTConv
 - Deep Hash Distillation: https://github.com/youngkyunJang/Deep-Hash-Distillation
-
-## Reproducibility
-
-- This repository ships the UATD and PengCheng split lists.
-- Dataset images are not included because of their size and because they
-  belong to the original datasets. The paper describes where these datasets
-  come from. 
-- Query-set mAP was used for checkpoint selection in the original run.
-- See `NOTICE` and `third_party/` for upstream sources and license texts.
