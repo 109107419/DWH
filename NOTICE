@@ -16,9 +16,7 @@ Third-party components and papers that this implementation depends on:
 
 Please keep the notices of those upstream works if this code is later
 redistributed. The original UATD and PengCheng split lists are included
-under `UATD/` and `PengCheng/`. Dataset images, pretrained
-weights, and trained checkpoints are not part of this package.
-
+under `UATD/` and `PengCheng/`. 
 Upstream license copies
 -----------------------
 WTConv (wavelet layers and filters, adapted for DWH)
