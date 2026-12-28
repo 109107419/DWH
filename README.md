@@ -31,8 +31,9 @@ No dataset, pretrained file, or checkpoint is downloaded by these scripts.
 
 ## Dataset Preparation
 
-1. Download the UATD and PengCheng images. This repository does not include
-   the original images.
+1. Obtain the UATD and PengCheng images from the sources described in the
+   paper. This repository does not include the original images, because they
+   belong to those datasets and are too large to redistribute here.
 2. Place the images so that `--image_root` is the dataset root:
    - UATD: `/path/to/UATD` contains `UATD_Training/images` and `UATD_Test/images`
    - PengCheng: `/path/to/pengcheng` contains `PENGCHENG_Training/image` and `PENGCHENG_Test/image`
@@ -110,8 +111,7 @@ python test.py \
   --device cuda
 ```
 
-Gallery and query loaders do **not** apply CLAHE. Images are resized to 256,
-center-cropped to 224, and ImageNet-normalized. Codes are binarized with
+Images are resized to 256, center-cropped to 224, and ImageNet-normalized. Codes are binarized with
 `sign`. Two samples are relevant when the label dot product is greater than 0.
 
 ### Evaluation protocols
@@ -135,7 +135,9 @@ keys look like `module.0.backbone...` and `module.1.Hash...`.
 
 ## Reproducibility
 
-- This repository ships the original UATD and PengCheng split lists.
-- Dataset images, pretrained weights, and trained checkpoints are not included.
+- This repository ships the UATD and PengCheng split lists.
+- Dataset images are not included because of their size and because they
+  belong to the original datasets. The paper describes where these datasets
+  come from. 
 - Query-set mAP was used for checkpoint selection in the original run.
 - See `NOTICE` and `third_party/` for upstream sources and license texts.
