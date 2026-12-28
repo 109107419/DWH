@@ -1,0 +1,32 @@
+DWH source notice
+=================
+
+Third-party components and papers that this implementation depends on:
+
+- Deep Hash Distillation (DHD), ECCV 2022. Hash proxy, distillation, and
+  BCE quantization follow that training recipe.
+- Central Similarity Quantization (CSQ), CVPR 2020. Center, orthogonal, and
+  tanh quantization terms follow CSQ.
+- ConvNeXt / timm. The WTConvNeXt block layout follows the public ConvNeXt
+  implementation in pytorch-image-models.
+- WTConv. WTConv2d and the wavelet filter helpers follow the WTConv
+  convolution design. Wavelet coefficients are obtained through PyWavelets.
+- CBAM, Woo et al., ECCV 2018. Channel and spatial attention are used after
+  FGSF fusion.
+
+Please keep the notices of those upstream works if this code is later
+redistributed. Dataset images, split lists, pretrained weights, and trained
+checkpoints are not part of this package.
+
+Upstream license copies
+-----------------------
+WTConv (wavelet layers and filters, adapted for DWH)
+https://github.com/BGU-CS-VIL/WTConv/blob/main/LICENSE
+See third_party/WTConv-LICENSE.txt.
+
+timm (ConvNeXt block layout, adapted for the WTConvNeXt backbone)
+https://github.com/huggingface/pytorch-image-models/blob/main/LICENSE
+See third_party/timm-LICENSE.txt.
+
+These files apply to their respective upstream components. They do not
+assign a project-wide license to DWH or to other referenced works.
